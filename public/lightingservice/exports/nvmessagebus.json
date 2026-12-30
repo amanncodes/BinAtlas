@@ -1,0 +1,73 @@
+{
+  "file": "nvmessagebus.dll",
+  "raw_count": 6,
+  "clean_count": 6,
+  "exports": [
+    {
+      "address": "10013760",
+      "rva": "00013760",
+      "type": "Export",
+      "ordinal": 1,
+      "symbol": "generateMessageBusUniqueId",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10013770",
+      "rva": "00013770",
+      "type": "Export",
+      "ordinal": 2,
+      "symbol": "getMessageBusInterface",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10013780",
+      "rva": "00013780",
+      "type": "Export",
+      "ordinal": 3,
+      "symbol": "getMessageBusInterfaceWithConfig",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10013AA0",
+      "rva": "00013AA0",
+      "type": "Export",
+      "ordinal": 4,
+      "symbol": "getSharedMessageBusInterface",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10013AB0",
+      "rva": "00013AB0",
+      "type": "Export",
+      "ordinal": 5,
+      "symbol": "getSharedMessageBusInterfaceWithConfig",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "100141E0",
+      "rva": "000141E0",
+      "type": "Export",
+      "ordinal": 6,
+      "symbol": "releaseMessageBusInterface",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    }
+  ]
+}

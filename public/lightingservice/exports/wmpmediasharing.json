@@ -1,0 +1,29 @@
+{
+  "file": "wmpmediasharing.dll",
+  "raw_count": 2,
+  "clean_count": 2,
+  "exports": [
+    {
+      "address": "10003480",
+      "rva": "00003480",
+      "type": "Export",
+      "ordinal": 1,
+      "symbol": "DllCanUnloadNow",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10003500",
+      "rva": "00003500",
+      "type": "Export",
+      "ordinal": 2,
+      "symbol": "DllGetClassObject",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    }
+  ]
+}

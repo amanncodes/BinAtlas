@@ -1,0 +1,84 @@
+{
+  "file": "aahmlib.dll",
+  "raw_count": 7,
+  "clean_count": 7,
+  "exports": [
+    {
+      "address": "0040176C",
+      "rva": "0000176C",
+      "type": "Export",
+      "ordinal": 1,
+      "symbol": "HM_GetData",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "00401CF0",
+      "rva": "00001CF0",
+      "type": "Export",
+      "ordinal": 2,
+      "symbol": "HM_SetData",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "004021A0",
+      "rva": "000021A0",
+      "type": "Export",
+      "ordinal": 3,
+      "symbol": "HM_SetDefault",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "0040231C",
+      "rva": "0000231C",
+      "type": "Export",
+      "ordinal": 4,
+      "symbol": "HM_EnableWarning",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "0040273C",
+      "rva": "0000273C",
+      "type": "Export",
+      "ordinal": 5,
+      "symbol": "@@Comface@Initialize",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "0040274C",
+      "rva": "0000274C",
+      "type": "Export",
+      "ordinal": 6,
+      "symbol": "@@Comface@Finalize",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "004830FC",
+      "rva": "000830FC",
+      "type": "Export",
+      "ordinal": 7,
+      "symbol": "___CPPdebugHook",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    }
+  ]
+}

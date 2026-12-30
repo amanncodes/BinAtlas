@@ -1,0 +1,205 @@
+{
+  "file": "aurahuewrapper.dll",
+  "raw_count": 18,
+  "clean_count": 18,
+  "exports": [
+    {
+      "address": "100014E7",
+      "rva": "000014E7",
+      "type": "Export",
+      "ordinal": 2,
+      "symbol": "GetHueStatus",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001508",
+      "rva": "00001508",
+      "type": "Export",
+      "ordinal": 3,
+      "symbol": "HueConnect",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001528",
+      "rva": "00001528",
+      "type": "Export",
+      "ordinal": 18,
+      "symbol": "HueConnectDirect",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001547",
+      "rva": "00001547",
+      "type": "Export",
+      "ordinal": 4,
+      "symbol": "HueDisconnect",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001567",
+      "rva": "00001567",
+      "type": "Export",
+      "ordinal": 5,
+      "symbol": "GetDisconnectReason",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001589",
+      "rva": "00001589",
+      "type": "Export",
+      "ordinal": 1,
+      "symbol": "GetAvalibleBridges",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "100015A8",
+      "rva": "000015A8",
+      "type": "Export",
+      "ordinal": 9,
+      "symbol": "SetHueMode",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "100015CA",
+      "rva": "000015CA",
+      "type": "Export",
+      "ordinal": 10,
+      "symbol": "SetHueRGB",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "100015EA",
+      "rva": "000015EA",
+      "type": "Export",
+      "ordinal": 19,
+      "symbol": "SetHueHSB",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001608",
+      "rva": "00001608",
+      "type": "Export",
+      "ordinal": 20,
+      "symbol": "SetHueBrightness",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001628",
+      "rva": "00001628",
+      "type": "Export",
+      "ordinal": 11,
+      "symbol": "SetHueFrame",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001647",
+      "rva": "00001647",
+      "type": "Export",
+      "ordinal": 6,
+      "symbol": "TurnLightsOn",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001667",
+      "rva": "00001667",
+      "type": "Export",
+      "ordinal": 7,
+      "symbol": "TurnLightsOff",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001688",
+      "rva": "00001688",
+      "type": "Export",
+      "ordinal": 13,
+      "symbol": "HueAlert",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "100016A8",
+      "rva": "000016A8",
+      "type": "Export",
+      "ordinal": 14,
+      "symbol": "HueEffect",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "100016C7",
+      "rva": "000016C7",
+      "type": "Export",
+      "ordinal": 15,
+      "symbol": "GetLightCount",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "100016E8",
+      "rva": "000016E8",
+      "type": "Export",
+      "ordinal": 16,
+      "symbol": "HueNeedPushButton",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001707",
+      "rva": "00001707",
+      "type": "Export",
+      "ordinal": 17,
+      "symbol": "RefrshHueBridge",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    }
+  ]
+}

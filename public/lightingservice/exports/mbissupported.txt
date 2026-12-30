@@ -1,0 +1,4 @@
+Address=10003550
+Type=Export
+Ordinal=1
+Symbol=IsASUSMB

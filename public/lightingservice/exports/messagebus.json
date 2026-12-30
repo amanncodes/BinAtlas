@@ -1,0 +1,139 @@
+{
+  "file": "messagebus.dll",
+  "raw_count": 12,
+  "clean_count": 12,
+  "exports": [
+    {
+      "address": "100D3770",
+      "rva": "000D3770",
+      "type": "Export",
+      "ordinal": 1,
+      "symbol": "generateMessageBusUniqueId",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "100D3820",
+      "rva": "000D3820",
+      "type": "Export",
+      "ordinal": 2,
+      "symbol": "getMessageBusInterface",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "100D3830",
+      "rva": "000D3830",
+      "type": "Export",
+      "ordinal": 3,
+      "symbol": "getMessageBusInterfaceWithConfig",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "100D3920",
+      "rva": "000D3920",
+      "type": "Export",
+      "ordinal": 4,
+      "symbol": "getSharedMessageBusInterface",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "100D3930",
+      "rva": "000D3930",
+      "type": "Export",
+      "ordinal": 5,
+      "symbol": "getSharedMessageBusInterfaceWithConfig",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "100D3BF0",
+      "rva": "000D3BF0",
+      "type": "Export",
+      "ordinal": 12,
+      "symbol": "releaseMessageBusInterface",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "100D6120",
+      "rva": "000D6120",
+      "type": "Export",
+      "ordinal": 6,
+      "symbol": "messageBusAddObserver",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "100D6140",
+      "rva": "000D6140",
+      "type": "Export",
+      "ordinal": 7,
+      "symbol": "messageBusDelete",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "100D6160",
+      "rva": "000D6160",
+      "type": "Export",
+      "ordinal": 8,
+      "symbol": "messageBusNew",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "100D61B0",
+      "rva": "000D61B0",
+      "type": "Export",
+      "ordinal": 9,
+      "symbol": "messageBusPostEncryptedMessage",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "100D61E0",
+      "rva": "000D61E0",
+      "type": "Export",
+      "ordinal": 10,
+      "symbol": "messageBusPostMessage",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "100D6210",
+      "rva": "000D6210",
+      "type": "Export",
+      "ordinal": 11,
+      "symbol": "messageBusRemoveObserver",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    }
+  ]
+}

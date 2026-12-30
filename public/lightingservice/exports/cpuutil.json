@@ -1,0 +1,40 @@
+{
+  "file": "cpuutil.dll",
+  "raw_count": 3,
+  "clean_count": 3,
+  "exports": [
+    {
+      "address": "100012C0",
+      "rva": "000012C0",
+      "type": "Export",
+      "ordinal": 1,
+      "symbol": "Get_NumberOfProcessors",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10002950",
+      "rva": "00002950",
+      "type": "Export",
+      "ordinal": 2,
+      "symbol": "cuInit",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10002980",
+      "rva": "00002980",
+      "type": "Export",
+      "ordinal": 3,
+      "symbol": "cuUpdate",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    }
+  ]
+}

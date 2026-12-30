@@ -1,0 +1,62 @@
+{
+  "file": "screencolorlib.dll",
+  "raw_count": 5,
+  "clean_count": 5,
+  "exports": [
+    {
+      "address": "10007CA0",
+      "rva": "00007CA0",
+      "type": "Export",
+      "ordinal": 3,
+      "symbol": "GetScreenSize",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10007CE0",
+      "rva": "00007CE0",
+      "type": "Export",
+      "ordinal": 2,
+      "symbol": "GetCaptureAreaColorEx",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "100087B0",
+      "rva": "000087B0",
+      "type": "Export",
+      "ordinal": 1,
+      "symbol": "GetCaptureAreaColor",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "100087F0",
+      "rva": "000087F0",
+      "type": "Export",
+      "ordinal": 5,
+      "symbol": "SaveClipboard",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10008AD0",
+      "rva": "00008AD0",
+      "type": "Export",
+      "ordinal": 4,
+      "symbol": "SaveCapture",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    }
+  ]
+}

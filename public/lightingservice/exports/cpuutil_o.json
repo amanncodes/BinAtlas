@@ -1,0 +1,29 @@
+{
+  "file": "cpuutil_o.dll",
+  "raw_count": 2,
+  "clean_count": 2,
+  "exports": [
+    {
+      "address": "10001860",
+      "rva": "00001860",
+      "type": "Export",
+      "ordinal": 1,
+      "symbol": "cuInit",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001880",
+      "rva": "00001880",
+      "type": "Export",
+      "ordinal": 2,
+      "symbol": "cuUpdate",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    }
+  ]
+}

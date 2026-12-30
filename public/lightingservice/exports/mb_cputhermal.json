@@ -1,0 +1,95 @@
+{
+  "file": "mb_cputhermal.dll",
+  "raw_count": 8,
+  "clean_count": 8,
+  "exports": [
+    {
+      "address": "1000B030",
+      "rva": "0000B030",
+      "type": "Export",
+      "ordinal": 3,
+      "symbol": "??1IMotherboardCPUThermal@@UAE@XZ",
+      "symbol_undecorated": "public: virtual __thiscall IMotherboardCPUThermal::~IMotherboardCPUThermal(void)",
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "1000B040",
+      "rva": "0000B040",
+      "type": "Export",
+      "ordinal": 2,
+      "symbol": "??0IMotherboardCPUThermal@@QAE@XZ",
+      "symbol_undecorated": "public: __thiscall IMotherboardCPUThermal::IMotherboardCPUThermal(void)",
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "1000B050",
+      "rva": "0000B050",
+      "type": "Export",
+      "ordinal": 1,
+      "symbol": "??0IMotherboardCPUThermal@@QAE@ABV0@@Z",
+      "symbol_undecorated": "public: __thiscall IMotherboardCPUThermal::IMotherboardCPUThermal(class IMotherboardCPUThermal const &)",
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "1000B060",
+      "rva": "0000B060",
+      "type": "Export",
+      "ordinal": 4,
+      "symbol": "??4IMotherboardCPUThermal@@QAEAAV0@ABV0@@Z",
+      "symbol_undecorated": "public: class IMotherboardCPUThermal & __thiscall IMotherboardCPUThermal::operator=(class IMotherboardCPUThermal const &)",
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "1000B1E0",
+      "rva": "0000B1E0",
+      "type": "Export",
+      "ordinal": 8,
+      "symbol": "instance",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "1000B1F0",
+      "rva": "0000B1F0",
+      "type": "Export",
+      "ordinal": 6,
+      "symbol": "GetTemperature",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "1000B210",
+      "rva": "0000B210",
+      "type": "Export",
+      "ordinal": 7,
+      "symbol": "SupportTemperature",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10010290",
+      "rva": "00010290",
+      "type": "Export",
+      "ordinal": 5,
+      "symbol": "??_7IMotherboardCPUThermal@@6B@",
+      "symbol_undecorated": "const IMotherboardCPUThermal::`vftable'",
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    }
+  ]
+}

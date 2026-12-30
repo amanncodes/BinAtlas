@@ -1,0 +1,12 @@
+Address=100012C0
+Type=Export
+Ordinal=1
+Symbol=Get_NumberOfProcessors
+Address=10002950
+Type=Export
+Ordinal=2
+Symbol=cuInit
+Address=10002980
+Type=Export
+Ordinal=3
+Symbol=cuUpdate

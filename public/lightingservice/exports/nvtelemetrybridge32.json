@@ -1,0 +1,260 @@
+{
+  "file": "nvtelemetrybridge32.dll",
+  "raw_count": 23,
+  "clean_count": 23,
+  "exports": [
+    {
+      "address": "100017D0",
+      "rva": "000017D0",
+      "type": "Export",
+      "ordinal": 11,
+      "symbol": "Init_2",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001A90",
+      "rva": "00001A90",
+      "type": "Export",
+      "ordinal": 10,
+      "symbol": "Init",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001AA0",
+      "rva": "00001AA0",
+      "type": "Export",
+      "ordinal": 2,
+      "symbol": "DeInit",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001B10",
+      "rva": "00001B10",
+      "type": "Export",
+      "ordinal": 13,
+      "symbol": "NvTelemetrySendEvent",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001CF0",
+      "rva": "00001CF0",
+      "type": "Export",
+      "ordinal": 12,
+      "symbol": "NvTelemetrySendAnonymousEvent",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001ED0",
+      "rva": "00001ED0",
+      "type": "Export",
+      "ordinal": 14,
+      "symbol": "NvTelemetrySendFeedback",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001F00",
+      "rva": "00001F00",
+      "type": "Export",
+      "ordinal": 15,
+      "symbol": "NvTelemetrySendFeedback_2",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10002060",
+      "rva": "00002060",
+      "type": "Export",
+      "ordinal": 16,
+      "symbol": "NvTelemetrySendFeedback_4",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "100021C0",
+      "rva": "000021C0",
+      "type": "Export",
+      "ordinal": 17,
+      "symbol": "NvTelemetrySendFeedback_5",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "100022D0",
+      "rva": "000022D0",
+      "type": "Export",
+      "ordinal": 18,
+      "symbol": "NvTelemetrySetAbContext",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "100022E0",
+      "rva": "000022E0",
+      "type": "Export",
+      "ordinal": 8,
+      "symbol": "GetTelemetryDeviceId",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "100023E0",
+      "rva": "000023E0",
+      "type": "Export",
+      "ordinal": 6,
+      "symbol": "GetBridgeVersion",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "100023F0",
+      "rva": "000023F0",
+      "type": "Export",
+      "ordinal": 23,
+      "symbol": "SetUserTelemetryConsent",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "100025E0",
+      "rva": "000025E0",
+      "type": "Export",
+      "ordinal": 9,
+      "symbol": "GetUserTelemetryConsent",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "100026E0",
+      "rva": "000026E0",
+      "type": "Export",
+      "ordinal": 20,
+      "symbol": "SetDeviceTelemetryConsent",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "100028D0",
+      "rva": "000028D0",
+      "type": "Export",
+      "ordinal": 7,
+      "symbol": "GetDeviceTelemetryConsent",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "100029D0",
+      "rva": "000029D0",
+      "type": "Export",
+      "ordinal": 5,
+      "symbol": "GetActivityById",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10002AD0",
+      "rva": "00002AD0",
+      "type": "Export",
+      "ordinal": 19,
+      "symbol": "ReleaseActivity",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10002C00",
+      "rva": "00002C00",
+      "type": "Export",
+      "ordinal": 1,
+      "symbol": "AddActivity",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10002E00",
+      "rva": "00002E00",
+      "type": "Export",
+      "ordinal": 3,
+      "symbol": "DeleteActivity",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10002FE0",
+      "rva": "00002FE0",
+      "type": "Export",
+      "ordinal": 4,
+      "symbol": "FreeTelemetryString",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "100030B0",
+      "rva": "000030B0",
+      "type": "Export",
+      "ordinal": 22,
+      "symbol": "SetLocalizedEndpoints",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "100032B0",
+      "rva": "000032B0",
+      "type": "Export",
+      "ordinal": 21,
+      "symbol": "SetDistributedTracingState",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    }
+  ]
+}

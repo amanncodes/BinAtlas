@@ -1,0 +1,51 @@
+{
+  "file": "wmpnssui.dll",
+  "raw_count": 4,
+  "clean_count": 4,
+  "exports": [
+    {
+      "address": "10001C60",
+      "rva": "00001C60",
+      "type": "Export",
+      "ordinal": 1,
+      "symbol": "DllCanUnloadNow",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001C80",
+      "rva": "00001C80",
+      "type": "Export",
+      "ordinal": 2,
+      "symbol": "DllGetClassObject",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001D00",
+      "rva": "00001D00",
+      "type": "Export",
+      "ordinal": 3,
+      "symbol": "DllRegisterServer",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001D00",
+      "rva": "00001D00",
+      "type": "Export",
+      "ordinal": 4,
+      "symbol": "DllUnregisterServer",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    }
+  ]
+}

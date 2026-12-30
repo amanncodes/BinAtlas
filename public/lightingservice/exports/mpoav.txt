@@ -1,0 +1,16 @@
+Address=10002E20
+Type=Export
+Ordinal=1
+Symbol=DllCanUnloadNow
+Address=10002E60
+Type=Export
+Ordinal=2
+Symbol=DllGetClassObject
+Address=10002EA0
+Type=Export
+Ordinal=3
+Symbol=DllRegisterServer
+Address=10002EA0
+Type=Export
+Ordinal=4
+Symbol=DllUnregisterServer

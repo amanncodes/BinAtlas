@@ -1,0 +1,62 @@
+{
+  "file": "mpvis.dll",
+  "raw_count": 5,
+  "clean_count": 5,
+  "exports": [
+    {
+      "address": "10004100",
+      "rva": "00004100",
+      "type": "Export",
+      "ordinal": 3,
+      "symbol": "DllMain",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10004140",
+      "rva": "00004140",
+      "type": "Export",
+      "ordinal": 1,
+      "symbol": "DllCanUnloadNow",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10004160",
+      "rva": "00004160",
+      "type": "Export",
+      "ordinal": 2,
+      "symbol": "DllGetClassObject",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10004180",
+      "rva": "00004180",
+      "type": "Export",
+      "ordinal": 4,
+      "symbol": "DllRegisterServer",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10004190",
+      "rva": "00004190",
+      "type": "Export",
+      "ordinal": 5,
+      "symbol": "DllUnregisterServer",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    }
+  ]
+}

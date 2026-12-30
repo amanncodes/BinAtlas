@@ -1,0 +1,29 @@
+{
+  "file": "nb_cputhermal.dll",
+  "raw_count": 2,
+  "clean_count": 2,
+  "exports": [
+    {
+      "address": "100014F0",
+      "rva": "000014F0",
+      "type": "Export",
+      "ordinal": 1,
+      "symbol": "GetTemperature",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001570",
+      "rva": "00001570",
+      "type": "Export",
+      "ordinal": 2,
+      "symbol": "SupportTemperature",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    }
+  ]
+}

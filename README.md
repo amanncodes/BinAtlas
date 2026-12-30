@@ -4,6 +4,12 @@ BinAtlas analyzes Windows executable files (`.exe`) and dynamic libraries (`.dll
 
 It combines static import and export data with optional runtime module observations. The result helps you understand how a collection of binaries is connected before moving on to deeper reverse engineering.
 
+## Live demo
+
+[Open the LightingService dependency graph](https://amanncodes.github.io/BinAtlas/lightingservice/)
+
+This portal is a published snapshot of an analysis run. To publish an updated graph, regenerate the portal, copy its contents into `public/lightingservice`, and push the change to `main`.
+
 ## What it does
 
 - Scans a directory tree for EXE and DLL files.

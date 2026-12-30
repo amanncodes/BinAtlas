@@ -1,0 +1,8 @@
+Address=10003480
+Type=Export
+Ordinal=1
+Symbol=DllCanUnloadNow
+Address=10003500
+Type=Export
+Ordinal=2
+Symbol=DllGetClassObject

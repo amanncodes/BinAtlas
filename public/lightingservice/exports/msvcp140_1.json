@@ -1,0 +1,84 @@
+{
+  "file": "msvcp140_1.dll",
+  "raw_count": 7,
+  "clean_count": 7,
+  "exports": [
+    {
+      "address": "10001940",
+      "rva": "00001940",
+      "type": "Export",
+      "ordinal": 1,
+      "symbol": "_Aligned_get_default_resource",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001950",
+      "rva": "00001950",
+      "type": "Export",
+      "ordinal": 2,
+      "symbol": "_Aligned_new_delete_resource",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001960",
+      "rva": "00001960",
+      "type": "Export",
+      "ordinal": 3,
+      "symbol": "_Aligned_set_default_resource",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001980",
+      "rva": "00001980",
+      "type": "Export",
+      "ordinal": 4,
+      "symbol": "_Unaligned_get_default_resource",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001990",
+      "rva": "00001990",
+      "type": "Export",
+      "ordinal": 5,
+      "symbol": "_Unaligned_new_delete_resource",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "100019A0",
+      "rva": "000019A0",
+      "type": "Export",
+      "ordinal": 6,
+      "symbol": "_Unaligned_set_default_resource",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "100019C0",
+      "rva": "000019C0",
+      "type": "Export",
+      "ordinal": 7,
+      "symbol": "null_memory_resource",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    }
+  ]
+}

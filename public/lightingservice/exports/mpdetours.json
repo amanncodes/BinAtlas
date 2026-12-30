@@ -1,0 +1,128 @@
+{
+  "file": "mpdetours.dll",
+  "raw_count": 11,
+  "clean_count": 11,
+  "exports": [
+    {
+      "address": "1000ACB0",
+      "rva": "0000ACB0",
+      "type": "Export",
+      "ordinal": 4,
+      "symbol": "MpDetoursNotifyPreDragDrop",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "1000AE10",
+      "rva": "0000AE10",
+      "type": "Export",
+      "ordinal": 3,
+      "symbol": "MpDetoursNotifyPostDragDrop",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "1000AEA0",
+      "rva": "0000AEA0",
+      "type": "Export",
+      "ordinal": 1,
+      "symbol": "MpDetoursNotifyEnterDropTarget",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "1000AFF0",
+      "rva": "0000AFF0",
+      "type": "Export",
+      "ordinal": 2,
+      "symbol": "MpDetoursNotifyLeaveDropTarget",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "100112E0",
+      "rva": "000112E0",
+      "type": "Export",
+      "ordinal": 9,
+      "symbol": "MpDetoursNotifyPreCopyToClipboard",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10011470",
+      "rva": "00011470",
+      "type": "Export",
+      "ordinal": 6,
+      "symbol": "MpDetoursNotifyPostCopyToClipboard",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10011530",
+      "rva": "00011530",
+      "type": "Export",
+      "ordinal": 10,
+      "symbol": "MpDetoursNotifyPrePasteFromClipboard",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10011700",
+      "rva": "00011700",
+      "type": "Export",
+      "ordinal": 7,
+      "symbol": "MpDetoursNotifyPostPasteFromClipboard",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10011750",
+      "rva": "00011750",
+      "type": "Export",
+      "ordinal": 5,
+      "symbol": "MpDetoursMustPasteFromSystemClipboard",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "100118E0",
+      "rva": "000118E0",
+      "type": "Export",
+      "ordinal": 11,
+      "symbol": "MpDetoursNotifyPreStashClipboard",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10011930",
+      "rva": "00011930",
+      "type": "Export",
+      "ordinal": 8,
+      "symbol": "MpDetoursNotifyPostStashClipboard",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    }
+  ]
+}

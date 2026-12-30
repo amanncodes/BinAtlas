@@ -1,0 +1,194 @@
+{
+  "file": "log4cxxwrapper.dll",
+  "raw_count": 17,
+  "clean_count": 17,
+  "exports": [
+    {
+      "address": "10001010",
+      "rva": "00001010",
+      "type": "Export",
+      "ordinal": 1,
+      "symbol": "Log4cxxBasicConfigure",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001020",
+      "rva": "00001020",
+      "type": "Export",
+      "ordinal": 2,
+      "symbol": "Log4cxxPropertyConfigureA",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001080",
+      "rva": "00001080",
+      "type": "Export",
+      "ordinal": 3,
+      "symbol": "Log4cxxPropertyConfigureW",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "100010E0",
+      "rva": "000010E0",
+      "type": "Export",
+      "ordinal": 4,
+      "symbol": "Log4cxxDOMConfigureA",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001180",
+      "rva": "00001180",
+      "type": "Export",
+      "ordinal": 5,
+      "symbol": "Log4cxxDOMConfigureW",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001410",
+      "rva": "00001410",
+      "type": "Export",
+      "ordinal": 6,
+      "symbol": "Log4cxxDebugA",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001410",
+      "rva": "00001410",
+      "type": "Export",
+      "ordinal": 8,
+      "symbol": "Log4cxxInfoA",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001410",
+      "rva": "00001410",
+      "type": "Export",
+      "ordinal": 10,
+      "symbol": "Log4cxxWarnA",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001410",
+      "rva": "00001410",
+      "type": "Export",
+      "ordinal": 12,
+      "symbol": "Log4cxxErrorA",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001410",
+      "rva": "00001410",
+      "type": "Export",
+      "ordinal": 14,
+      "symbol": "Log4cxxTraceA",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001430",
+      "rva": "00001430",
+      "type": "Export",
+      "ordinal": 7,
+      "symbol": "Log4cxxDebugW",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001430",
+      "rva": "00001430",
+      "type": "Export",
+      "ordinal": 9,
+      "symbol": "Log4cxxInfoW",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001430",
+      "rva": "00001430",
+      "type": "Export",
+      "ordinal": 11,
+      "symbol": "Log4cxxWarnW",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001430",
+      "rva": "00001430",
+      "type": "Export",
+      "ordinal": 13,
+      "symbol": "Log4cxxErrorW",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001430",
+      "rva": "00001430",
+      "type": "Export",
+      "ordinal": 15,
+      "symbol": "Log4cxxTraceW",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001450",
+      "rva": "00001450",
+      "type": "Export",
+      "ordinal": 16,
+      "symbol": "Log4cxxGetLoggerA",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    },
+    {
+      "address": "10001480",
+      "rva": "00001480",
+      "type": "Export",
+      "ordinal": 17,
+      "symbol": "Log4cxxGetLoggerW",
+      "symbol_undecorated": null,
+      "forwarder": null,
+      "is_clean": true,
+      "reason": null
+    }
+  ]
+}

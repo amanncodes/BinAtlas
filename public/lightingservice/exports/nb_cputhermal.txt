@@ -1,0 +1,8 @@
+Address=100014F0
+Type=Export
+Ordinal=1
+Symbol=GetTemperature
+Address=10001570
+Type=Export
+Ordinal=2
+Symbol=SupportTemperature
