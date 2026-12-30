@@ -1,0 +1,8 @@
+﻿import logging
+
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(asctime)s | %(levelname)-7s | %(message)s",
+)
+
+app_logger = logging.getLogger("binatlas")
