@@ -1,0 +1,39 @@
+/* BinAtlas "midnight" theme: overrides the base stylesheets */
+html, body, #left { background: #0b1020; }
+body { color: #d7def0; font-family: 'Segoe UI', system-ui, sans-serif; }
+
+#cy {
+	--cosmograph-label-background-color: #151d36;
+	--cosmograph-label-border-radius: 999px;
+	--cosmograph-label-font-weight: 500;
+	background-image: radial-gradient(circle at 50% 45%, #18224a 0%, #0b1020 70%);
+}
+
+#toolbar, .panel-card, .search-overlay {
+	background: rgba(19, 26, 48, 0.94);
+	border-color: #26325a;
+	border-radius: 14px;
+}
+
+#side { background: #0e1428; border-left-color: #222c50; }
+#sideHeader { background: #121a33; border-bottom-color: #222c50; }
+.panel-title { color: #7dd3fc; letter-spacing: 0.3px; }
+.meta-key, .export-row .k, .status-line { color: #8b97b8; }
+
+.badge, button, #search, .btn-subtle, .floating-search-btn {
+	background: #1a2342;
+	border-color: #2c3966;
+}
+button:hover, .floating-search-btn:hover { background: #243058; border-color: #4a5aa0; }
+.btn-primary { background: #4f46e5; border-color: #6366f1; }
+.btn-primary:hover { background: #6366f1; }
+
+.export-item, .mono-box { background: #111931; border-color: #26325a; }
+.export-item:hover { background: #172142; border-color: #3b4a82; }
+.export-item .sym { color: #67e8f9; }
+
+input[type='checkbox'] { accent-color: #6366f1; }
+
+#footer { background: rgba(11, 16, 32, 0.95); border-top-color: #222c50; color: #8b97b8; }
+#footer a { color: #7dd3fc; }
+.panel-card .actions { background: #131a30; }
