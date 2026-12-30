@@ -1,0 +1,11 @@
+{
+  "name": "binatlas-portal-libs",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node bundle.mjs" },
+  "dependencies": {
+    "@cosmograph/cosmograph": "2.6.1",
+    "@duckdb/duckdb-wasm": "1.33.1-dev57.0"
+  },
+  "devDependencies": { "esbuild": "^0.25.0" }
+}
