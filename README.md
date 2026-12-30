@@ -6,7 +6,7 @@ It combines static import and export data with optional runtime module observati
 
 ## Live demo
 
-[Open the LightingService dependency graph](https://amanncodes.github.io/BinAtlas/lightingservice/)
+<a href="https://amanncodes.github.io/BinAtlas/lightingservice/" target="_blank" rel="noopener noreferrer">Open the LightingService dependency graph in a new tab</a>
 
 This portal is a published snapshot of an analysis run. To publish an updated graph, regenerate the portal, copy its contents into `public/lightingservice`, and push the change to `main`.
 
